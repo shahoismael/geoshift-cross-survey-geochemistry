@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use GeoShift, please cite it as below."
+title: "GeoShift: a four-survey geochemical benchmark for cross-survey evaluation under detection-limit censoring"
+type: software
+authors:
+  - family-names: Hassen
+    given-names: Shaho Ismael
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil, Erbil, Iraq"
+    orcid: "https://orcid.org/0000-0002-6403-7748"
+  - family-names: Sulaiman
+    given-names: Dashti Arif
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil, Erbil, Iraq"
+    orcid: "https://orcid.org/0009-0004-1212-7946"
+  - family-names: Abdulkhader
+    given-names: Serwan Ibrahem
+    affiliation: "Department of Chemical and Petrochemical Engineering, College of Engineering, Salahaddin University-Erbil, Erbil, Iraq"
+    orcid: "https://orcid.org/0000-0003-1411-6322"
+doi: 10.5281/zenodo.23269523
+license: MIT
+repository-code: "https://github.com/shahoismael/geoshift-cross-survey-geochemistry"
+version: 1.1.0
+date-released: 2026-12-30
+keywords:
+  - analytical provenance
+  - left-censored data
+  - leave-one-survey-out validation
+  - spatial cross-validation
+  - distribution shift
+  - continental-scale geochemical mapping

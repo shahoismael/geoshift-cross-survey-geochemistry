@@ -1,0 +1,32 @@
+rows kept in Task 2: 8280
+GEMAS floor cells: 72 {'Ag': 8, 'As': 2, 'Bi': 1, 'Ca': 5, 'Cd': 4, 'Co': 1, 'Hg': 16, 'Mg': 1, 'Na': 4, 'Nb': 2, 'Ni': 1, 'Sb': 15, 'Sc': 1, 'Sn': 8, 'Ti': 2, 'U': 1}
+GEMAS XRF/aqua-regia median ratio: Al 4.63, Ba 5.89, Ca 1.64, Cr 2.94, K 11.75, Mg 1.83, Mn 1.25, Na 146.44, Nb 25.13, P 1.21, Pb 1.29, Rb 4.86, Sr 5.33, Ti 34.62, V 2.51, Y 3.92, Zn 1.34
+
+TASK 1, GEMAS aqua_regia
+  mean RMSE  : random_k3 0.1460, environmental_k3 0.1557, spatial_k3 0.1649, loso 0.2602
+  median RMSE: random_k3 0.1439, environmental_k3 0.1533, spatial_k3 0.1669, loso 0.2333
+  LOSO/random 1.782, gap +0.1142, worse in 17 of 17
+  share of gap: spatial 0.165, environmental 0.084
+  random_k3: mean-baseline 0.4884, ridge 0.1783, median R2 0.913, bias^2 share of MSE 0.001
+    by survey: GEMAS 0.1728, NGSA 0.1417, NASGL 0.1310
+  loso: mean-baseline 0.5884, ridge 0.2647, median R2 0.625, bias^2 share of MSE 0.468
+    by survey: GEMAS 0.3609, NGSA 0.2180, NASGL 0.2017
+
+TASK 1, GEMAS xrf_total
+  mean RMSE  : random_k3 0.1314, environmental_k3 0.1407, spatial_k3 0.1480, loso 0.1884
+  median RMSE: random_k3 0.1340, environmental_k3 0.1379, spatial_k3 0.1479, loso 0.1945
+  LOSO/random 1.434, gap +0.0570, worse in 17 of 17
+  share of gap: spatial 0.292, environmental 0.163
+  random_k3: mean-baseline 0.3647, ridge 0.1580, median R2 0.871, bias^2 share of MSE 0.001
+    by survey: GEMAS 0.1254, NGSA 0.1406, NASGL 0.1300
+  loso: mean-baseline 0.3801, ridge 0.1946, median R2 0.678, bias^2 share of MSE 0.201
+    by survey: GEMAS 0.1674, NGSA 0.2086, NASGL 0.1893
+
+TASK 2 as_released   environmental_k3 BA 0.9531-0.9723, binding null 0.7126-0.7767
+TASK 2 as_released   random_k10       BA 0.9571-0.9812, binding null 0.7114-0.7618
+TASK 2 as_released   random_k3        BA 0.9636-0.9726, binding null 0.7251-0.7424
+TASK 2 as_released   spatial_k3       BA 0.9613-0.9709, binding null 0.7004-0.8005
+TASK 2 floor_flagged environmental_k3 BA 0.9533-0.9687, binding null 0.7096-0.7744
+TASK 2 floor_flagged random_k10       BA 0.9555-0.9781, binding null 0.7083-0.7603
+TASK 2 floor_flagged random_k3        BA 0.9622-0.9707, binding null 0.7232-0.7395
+TASK 2 floor_flagged spatial_k3       BA 0.9528-0.9693, binding null 0.6957-0.8000
