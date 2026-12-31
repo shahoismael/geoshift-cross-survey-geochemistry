@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/badge/Release-v1.1.0-blue)](https://github.com/shahoismael/geoshift-cross-survey-geochemistry/releases/tag/v1.1.0)
 [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25807582-blue)](https://doi.org/10.5281/zenodo.25807582)
-[![Data DOI](https://img.shields.io/badge/Data_DOI-10.5281%2Fzenodo.23269886-blue)](https://doi.org/10.5281/zenodo.23269886)
+[![Data DOI](https://img.shields.io/badge/Data_DOI-10.5281%2Fzenodo.25833885-blue)](https://doi.org/10.5281/zenodo.25833885)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-shahoismael%2Fgeoshift-yellow)](https://huggingface.co/datasets/shahoismael/geoshift)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/release/python-3110/)
 [![Code license: MIT](https://img.shields.io/badge/Code_License-MIT-green)](LICENSE)
@@ -27,7 +27,7 @@ GeoShift harmonises three continental-scale geochemical surveys into an **observ
 
 ## Data
 
-The harmonised tables are archived on Zenodo: https://doi.org/10.5281/zenodo.23269886 (mirror: https://huggingface.co/datasets/shahoismael/geoshift)
+The harmonised tables are archived on Zenodo: https://doi.org/10.5281/zenodo.25833885 (mirror: https://huggingface.co/datasets/shahoismael/geoshift)
 
 **GEMAS values are not redistributed.** They are published by Geological Survey Ireland on data.gov.ie under CC BY 4.0, and `audit/verify_gemas_gsi.py` fetches and verifies them record for record. NGSA (CC BY 4.0), NASGL (US public domain) and Tellus (CC BY 4.0) are redistributed in harmonised form.
 
