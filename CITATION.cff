@@ -18,8 +18,8 @@ authors:
 doi: 10.5281/zenodo.25807582
 license: MIT
 repository-code: "https://github.com/shahoismael/geoshift-cross-survey-geochemistry"
-version: 1.1.0
-date-released: 2026-12-30
+version: 1.1.1
+date-released: 2027-01-01
 keywords:
   - analytical provenance
   - left-censored data

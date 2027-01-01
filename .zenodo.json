@@ -1,8 +1,8 @@
 {
   "title": "GeoShift: a four-survey geochemical benchmark for cross-survey evaluation under detection-limit censoring (code)",
   "upload_type": "software",
-  "version": "1.1.0",
-  "description": "Evaluation harness, fold assignments, metadata, per-task results and preregistration for GeoShift, a four-survey geochemical benchmark (GEMAS, NGSA, NASGL, Tellus) for cross-survey evaluation under detection-limit censoring. Source survey data are not redistributed; the harness fetches them from their official providers at build time.",
+  "version": "1.1.1",
+  "description": "Evaluation code, frozen fold definitions, metadata, per-task results and specification files for GeoShift, a four-survey geochemical benchmark (GEMAS, NGSA, NASGL and Tellus) for cross-survey evaluation of machine learning under detection-limit censoring. GEMAS concentrations are not redistributed; the code downloads them from Geological Survey Ireland. The harmonised data are archived at https://doi.org/10.5281/zenodo.25833885.",
   "creators": [
     {
       "name": "Hassen, Shaho Ismael",

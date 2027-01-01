@@ -1,6 +1,6 @@
 # GeoShift
 
-[![Release](https://img.shields.io/badge/Release-v1.1.0-blue)](https://github.com/shahoismael/geoshift-cross-survey-geochemistry/releases/tag/v1.1.0)
+[![Release](https://img.shields.io/badge/Release-v1.1.1-blue)](https://github.com/shahoismael/geoshift-cross-survey-geochemistry/releases/tag/v1.1.1)
 [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25807582-blue)](https://doi.org/10.5281/zenodo.25807582)
 [![Data DOI](https://img.shields.io/badge/Data_DOI-10.5281%2Fzenodo.25833885-blue)](https://doi.org/10.5281/zenodo.25833885)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-shahoismael%2Fgeoshift-yellow)](https://huggingface.co/datasets/shahoismael/geoshift)
@@ -18,7 +18,7 @@ GeoShift harmonises three continental-scale geochemical surveys into an **observ
 
 | Folder | Contents |
 |---|---|
-| `harness/` | evaluation harness (`run_geoshift.py`, package `geoshift/`), permutation pooling, simulation and feasibility checks |
+| `harness/` | evaluation harness (`run_geoshift.py`, package `geoshift/`), input preparation (`prepare_inputs.py`), permutation pooling, simulation and feasibility checks |
 | `audit/` | scripts that built the crosswalk, censoring metadata, detection-limit tables, strata, variogram ranges and folds |
 | `folds/` | frozen fold definitions (seed 20260925), primary core element list, variogram ranges, NNDM distances |
 | `metadata/` | element crosswalk, exclusions, detection-limit tables, environmental strata, Tellus censoring catalogue |
@@ -29,13 +29,14 @@ GeoShift harmonises three continental-scale geochemical surveys into an **observ
 
 The harmonised tables are archived on Zenodo: https://doi.org/10.5281/zenodo.25833885 (mirror: https://huggingface.co/datasets/shahoismael/geoshift)
 
-**GEMAS values are not redistributed.** They are published by Geological Survey Ireland on data.gov.ie under CC BY 4.0, and `audit/verify_gemas_gsi.py` fetches and verifies them record for record. NGSA (CC BY 4.0), NASGL (US public domain) and Tellus (CC BY 4.0) are redistributed in harmonised form.
+**GEMAS values are not redistributed.** They are published by Geological Survey Ireland on data.gov.ie under CC BY 4.0, and `harness/prepare_inputs.py` downloads them from there. GEMAS carries no censoring flags: values below the limit were replaced by a constant, and the script infers the flags and limits with a documented rule. NGSA (CC BY 4.0), NASGL (US public domain) and Tellus (CC BY 4.0) are redistributed in harmonised form.
 
 ## Reproducing the results
 
-Python 3.11. Install with `pip install -r requirements.txt`, place the harmonised tables in `data/interim/` and the Tellus workbook in `data/tellus/` (or point the variables `GEOSHIFT_INTERIM`, `GEOSHIFT_TELLUS`, `GEOSHIFT_FOLDS`, `GEOSHIFT_METADATA`, `GEOSHIFT_RESULTS` elsewhere), then:
+Python 3.11. Install with `pip install -r requirements.txt`, download the data archive from Zenodo, place the Tellus workbook in `data/tellus/` (or point the variables `GEOSHIFT_INTERIM`, `GEOSHIFT_TELLUS`, `GEOSHIFT_FOLDS`, `GEOSHIFT_METADATA`, `GEOSHIFT_RESULTS` elsewhere), then:
 
 ```
+python harness/prepare_inputs.py --archive GeoShift-data-v1.1.0.zip   # builds data/interim/
 python harness/run_geoshift.py --check
 python harness/run_geoshift.py --task 1 --protocol loso --imputation half_lld --covariates environmental
 python harness/run_geoshift.py --task 2 --protocol random_k3
